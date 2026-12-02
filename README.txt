@@ -1,0 +1,1 @@
+GitHub Pages: upload all HTML files and style.css to repository root. Enable Pages. Configure custom domain eplc.power.pe.kr and DNS CNAME to your GitHub Pages host. DNS is case-insensitive. Brand spelling: ePLc. Contact details and corporate information are placeholders. No backend or live control is included.
